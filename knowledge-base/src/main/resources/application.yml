@@ -4,13 +4,5 @@ spring:
       max-file-size: 100MB
       max-request-size: 100MB
 
-openai:
-  api-key: ${OPENAI_API_KEY}
-
-pinecone:
-  api-key: ${PINECONE_API_KEY}
-  index: codebase-rag
-  namespace: codebase-rag
-
 server:
   port: 8080

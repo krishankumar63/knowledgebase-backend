@@ -41,10 +41,10 @@ public class QueryService {
         // 1. Embed the question
         Embedding questionEmbedding = embeddingModel.embed(question).content();
 
-        // 2. Fetch top 5 relevant chunks from Pinecone
+        // 2. Fetch top 3 relevant chunks from Pinecone
         EmbeddingSearchRequest searchRequest = EmbeddingSearchRequest.builder()
                 .queryEmbedding(questionEmbedding)
-                .maxResults(5)
+                .maxResults(3)
                 .minScore(0.70)
                 .build();
 

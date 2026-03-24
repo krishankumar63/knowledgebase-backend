@@ -22,7 +22,7 @@ public class IngestController {
 
     @PostMapping("/pdfs")
     public ResponseEntity<Map<String, String>> ingestPdfs(
-            @RequestParam("files") List<MultipartFile> files) {
+            @RequestParam("file") List<MultipartFile> files) {
 
         // Validate all files are PDFs
         List<String> invalid = new ArrayList<>();
