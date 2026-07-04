@@ -4,6 +4,6 @@ import lombok.Data;
 
 @Data
 public class QueryRequest {
-    //question
+    //question send
     private String question;
 }
